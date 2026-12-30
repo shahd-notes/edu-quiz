@@ -85,7 +85,7 @@
 </div>
 
 <div class="wrap" id="app"></div>
-<footer>كويز تدريبي — إعداد حماكشا لشهد · ديسمبر 2026</footer>
+
 
 <div class="submitbar" id="bar" style="display:none">
   <div class="in">
@@ -309,7 +309,7 @@ function submitExam(){
       : wrong.map(q=>`<div class="card"><div class="rev"><div class="qq">${q.q}</div>
           <div class="ans">الإجابة الصحيحة: ${correctLabel(q)}</div>
           <div class="exp">${q.e}</div></div></div>`).join("")}
-    <footer>كويز تدريبي — إعداد حماكشا لشهد · ديسمبر 2026</footer>`;
+    `;
   document.getElementById("again").onclick = ()=>{
     state.answers={}; state.submitted=false; state.confirmPending=false; state.t0=Date.now();
     window.scrollTo(0,0); buildExam();
